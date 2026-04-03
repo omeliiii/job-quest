@@ -1,0 +1,9 @@
+{
+  "site_package_search_strategy": "all",
+  "source_directories": [
+    "/Users/alessandromelillo/O2B/job-quest/backend"
+  ],
+  "search_path": [
+    "/Users/alessandromelillo/O2B/job-quest/backend/.venv/lib/python3.14/site-packages"
+  ]
+}

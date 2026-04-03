@@ -1,0 +1,7 @@
+{
+  "venvPath": "/Users/alessandromelillo/O2B/job-quest/backend",
+  "venv": ".venv",
+  "extraPaths": [
+    "/Users/alessandromelillo/O2B/job-quest/backend/.venv/lib/python3.14/site-packages"
+  ]
+}
